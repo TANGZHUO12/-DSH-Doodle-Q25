@@ -13,7 +13,7 @@
 ## 下载
 
 - **APK**：[`dist/DSH-Doodle-Q25.apk`](dist/DSH-Doodle-Q25.apk)（Git LFS，177 MB）
-- **直链下载**：<https://media.githubusercontent.com/media/TANGZHUO12/DSH-Doodle-Q25/main/dist/DSH-Doodle-Q25.apk>
+- **直链下载**：<https://media.githubusercontent.com/media/TANGZHUO12/-DSH-Doodle-Q25/main/dist/DSH-Doodle-Q25.apk>
 - 在 GitHub 文件页点 **Download** 也可以；克隆仓库时需要 `git lfs` 拉取大文件
 - 版本：`0.2.0`（versionCode 2）
 - 包名：`io.github.jackwener.dsh`
