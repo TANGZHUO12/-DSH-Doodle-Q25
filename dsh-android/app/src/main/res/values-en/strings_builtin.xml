@@ -1,0 +1,43 @@
+<resources>
+    <!-- Platform customization: built-in plugins (subagents / web / agent loop / terminal). Always on; limits only. -->
+    <string name="set_builtin">Built-in plugins</string>
+    <string name="builtin_intro">These four plugins are bundled with the engine and always on. No install, no switch — only their runtime limits are adjusted here.</string>
+    <string name="builtin_default">Default</string>
+    <string name="builtin_overridden">Overridden</string>
+    <string name="builtin_always_on">On by default</string>
+    <string name="builtin_reset_all">Reset all to defaults</string>
+    <string name="builtin_save">Save</string>
+    <string name="builtin_saved">Saved; applies when the engine next restarts idle</string>
+    <string name="builtin_invalid">Enter a valid number</string>
+
+    <string name="builtin_subagent">Subagents</string>
+    <string name="builtin_subagent_desc">Set delegation depth and parallel capacity. The model follows the current conversation.</string>
+    <string name="builtin_subagent_depth">Maximum recursion depth</string>
+    <string name="builtin_subagent_depth_desc">Default 1; 0 forbids further delegation.</string>
+    <string name="builtin_subagent_active">Parallel subagent cap</string>
+    <string name="builtin_subagent_active_desc">Default 8; counts every live child under one root agent.</string>
+
+    <string name="builtin_web">Web search and fetch</string>
+    <string name="builtin_web_desc">Choose the providers for web search and web fetch.</string>
+    <string name="builtin_web_default_hint">Defaults: DeepSeek server-side search / local HTTP fetch.</string>
+    <string name="builtin_web_search">Search provider</string>
+    <string name="builtin_web_fetch">Fetch provider</string>
+    <string name="builtin_web_search_default">Default</string>
+    <string name="builtin_web_search_official">Server</string>
+    <string name="builtin_web_search_api">Search API</string>
+    <string name="builtin_web_fetch_default">Default</string>
+    <string name="builtin_web_fetch_local">Local</string>
+    <string name="builtin_web_fetch_api">Fetch API</string>
+
+    <string name="builtin_loop">Agent loop</string>
+    <string name="builtin_loop_desc">How many parallel-safe tool calls one step may run at once.</string>
+    <string name="builtin_loop_parallel">Parallel tool calls</string>
+    <string name="builtin_loop_parallel_desc">Default 10.</string>
+
+    <string name="builtin_shell">Terminal</string>
+    <string name="builtin_shell_desc">Cap how long a command may run and how much of each output stream is kept.</string>
+    <string name="builtin_shell_timeout">Command timeout (ms)</string>
+    <string name="builtin_shell_timeout_desc">Default 60000 ms (60 s).</string>
+    <string name="builtin_shell_output">Output cap per stream (bytes)</string>
+    <string name="builtin_shell_output_desc">Default 64000 bytes (~64 KB); overflow spills to a temp file.</string>
+</resources>

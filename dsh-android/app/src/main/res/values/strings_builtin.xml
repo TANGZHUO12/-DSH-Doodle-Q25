@@ -1,0 +1,43 @@
+<resources>
+    <!-- 平台定制：内置插件（子智能体 / 网页 / Agent 循环 / 终端）。始终开启，只调参数。 -->
+    <string name="set_builtin">内置插件</string>
+    <string name="builtin_intro">这 4 个插件随引擎内置、始终开启，不需要安装或开关；这里只调整运行参数。</string>
+    <string name="builtin_default">默认</string>
+    <string name="builtin_overridden">已覆盖</string>
+    <string name="builtin_always_on">默认开启</string>
+    <string name="builtin_reset_all">恢复全部默认</string>
+    <string name="builtin_save">保存</string>
+    <string name="builtin_saved">已保存；引擎空闲时会自动重启生效</string>
+    <string name="builtin_invalid">请输入有效数字</string>
+
+    <string name="builtin_subagent">子智能体</string>
+    <string name="builtin_subagent_desc">设置子智能体的递归层级与并发数量；模型跟随当前会话。</string>
+    <string name="builtin_subagent_depth">最大递归深度</string>
+    <string name="builtin_subagent_depth_desc">默认 1；0 表示禁止继续委派。</string>
+    <string name="builtin_subagent_active">并行子智能体上限</string>
+    <string name="builtin_subagent_active_desc">默认 8；同一主智能体下所有层级合计。</string>
+
+    <string name="builtin_web">网页搜索与获取</string>
+    <string name="builtin_web_desc">选择网页搜索与网页获取使用的提供方。</string>
+    <string name="builtin_web_default_hint">默认：DeepSeek 服务端搜索 / 本机直接获取。</string>
+    <string name="builtin_web_search">搜索提供方</string>
+    <string name="builtin_web_fetch">获取提供方</string>
+    <string name="builtin_web_search_default">默认</string>
+    <string name="builtin_web_search_official">服务端</string>
+    <string name="builtin_web_search_api">Search API</string>
+    <string name="builtin_web_fetch_default">默认</string>
+    <string name="builtin_web_fetch_local">本机</string>
+    <string name="builtin_web_fetch_api">Fetch API</string>
+
+    <string name="builtin_loop">Agent 循环</string>
+    <string name="builtin_loop_desc">控制一步之内最多同时运行多少个可并行的工具调用。</string>
+    <string name="builtin_loop_parallel">并行工具调用数</string>
+    <string name="builtin_loop_parallel_desc">默认 10。</string>
+
+    <string name="builtin_shell">终端</string>
+    <string name="builtin_shell_desc">限制每条命令最多能跑多久、单条输出流保留多少内容。</string>
+    <string name="builtin_shell_timeout">命令超时（毫秒）</string>
+    <string name="builtin_shell_timeout_desc">默认 60000 毫秒（60 秒）。</string>
+    <string name="builtin_shell_output">单流输出上限（字节）</string>
+    <string name="builtin_shell_output_desc">默认 64000 字节（约 64 KB）；超出部分转存到临时文件。</string>
+</resources>

@@ -1,0 +1,26 @@
+# credentials
+*.key
+*.pem
+.env
+.env.*
+**/credentials.json
+**/.credentials.yaml
+
+# packages / build outputs
+*.apk
+*.aab
+*.ipa
+*.img
+**/build/
+.gradle/
+toolchains/
+node_modules/
+local.properties
+
+# system
+.DS_Store
+*.log
+.idea/
+
+# the distributed APK is stored via Git LFS
+!dist/*.apk

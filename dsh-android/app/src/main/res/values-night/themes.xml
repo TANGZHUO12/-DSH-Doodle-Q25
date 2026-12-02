@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Dsh" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF292B30</item>
+    </style>
+</resources>

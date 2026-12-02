@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.Dsh" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- 涂鸦DSH-Q25：窗口底色 = 素纸色，和白天主题的纸面一致（夜晚主题由 MainActivity 首帧后接管） -->
+        <item name="android:windowBackground">#FFEBE6E0</item>
+    </style>
+    <style name="Theme.Dsh.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/launcher_bg</item>
+        <!-- 启动画面用完整的自适应图标：素纸底 + 涂鸦鲸鱼，居中 -->
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Dsh</item>
+    </style>
+    <style name="Theme.Dsh.Quick" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

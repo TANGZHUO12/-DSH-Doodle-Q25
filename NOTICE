@@ -1,0 +1,32 @@
+DSH Doodle Q25
+==============
+
+Original code in this repository (the Q25 adaptation, the two doodle themes,
+the hand-drawn frame components, permission and self-check fixes, and build
+scripts) is licensed under the MIT License; see LICENSE.
+
+It is derived from the DSH for P26 project (MIT), which already carried the
+standalone permission settings, file-access modes and the Macintosh theme.
+
+This project builds on and redistributes source from:
+
+1. DeepSeek Harness
+   https://github.com/deepseek-ai/deepseek-harness
+   License: MIT
+
+2. DSH-Android
+   https://github.com/jackwener/DSH-Android
+   License: Apache License 2.0
+   The full Apache-2.0 license text is included at
+   dsh-android/LICENSE.
+
+The prebuilt APK contains the above upstream components together with the
+MIT-licensed changes of this project. Upstream copyright notices and license
+terms continue to apply to their respective code.
+
+The paper textures and the doodle whale artwork bundled in the APK were
+generated with LibTV (Seedream) for this project.
+
+The DSH whale mark is based on the official DeepSeek Harness icon and is
+used here for an unofficial community build; this project is not affiliated
+with DeepSeek.

@@ -1,0 +1,7 @@
+<!-- 涂鸦DSH-Q25：素纸底 + 居中的涂鸦鲸鱼。前景/背景都是 libtv 生成贴图处理出的 PNG。
+         前景里的鲸鱼整体居中并略上移，最远点在安全区（直径 66%）内，圆形遮罩也不裁尾鳍。 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_launcher_background"/>
+    <foreground android:drawable="@mipmap/ic_launcher_foreground"/>
+    <monochrome android:drawable="@mipmap/ic_launcher_foreground"/>
+</adaptive-icon>

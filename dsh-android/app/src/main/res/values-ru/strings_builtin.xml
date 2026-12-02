@@ -1,0 +1,43 @@
+<resources>
+    <!-- Платформенная настройка: встроенные плагины (субагенты / веб / цикл агента / терминал). -->
+    <string name="set_builtin">Встроенные плагины</string>
+    <string name="builtin_intro">Эти четыре плагина встроены в движок и всегда включены. Устанавливать их и переключать не нужно — здесь настраиваются только параметры.</string>
+    <string name="builtin_default">По умолчанию</string>
+    <string name="builtin_overridden">Переопределено</string>
+    <string name="builtin_always_on">Включено по умолчанию</string>
+    <string name="builtin_reset_all">Сбросить всё</string>
+    <string name="builtin_save">Сохранить</string>
+    <string name="builtin_saved">Сохранено; применится при следующем простое движка</string>
+    <string name="builtin_invalid">Введите корректное число</string>
+
+    <string name="builtin_subagent">Субагенты</string>
+    <string name="builtin_subagent_desc">Глубина делегирования и число параллельных субагентов. Модель наследуется от текущего диалога.</string>
+    <string name="builtin_subagent_depth">Максимальная глубина</string>
+    <string name="builtin_subagent_depth_desc">По умолчанию 1; 0 запрещает дальнейшее делегирование.</string>
+    <string name="builtin_subagent_active">Лимит параллельных субагентов</string>
+    <string name="builtin_subagent_active_desc">По умолчанию 8; учитываются все живые дочерние агенты одного корневого агента.</string>
+
+    <string name="builtin_web">Веб-поиск и загрузка</string>
+    <string name="builtin_web_desc">Выберите провайдеров для веб-поиска и загрузки.</string>
+    <string name="builtin_web_default_hint">По умолчанию: поиск DeepSeek на сервере / локальная HTTP-загрузка.</string>
+    <string name="builtin_web_search">Провайдер поиска</string>
+    <string name="builtin_web_fetch">Провайдер загрузки</string>
+    <string name="builtin_web_search_default">По умолчанию</string>
+    <string name="builtin_web_search_official">Сервер</string>
+    <string name="builtin_web_search_api">Search API</string>
+    <string name="builtin_web_fetch_default">По умолчанию</string>
+    <string name="builtin_web_fetch_local">Локально</string>
+    <string name="builtin_web_fetch_api">Fetch API</string>
+
+    <string name="builtin_loop">Цикл агента</string>
+    <string name="builtin_loop_desc">Сколько параллельных вызовов инструментов может выполняться за один шаг.</string>
+    <string name="builtin_loop_parallel">Параллельные вызовы</string>
+    <string name="builtin_loop_parallel_desc">По умолчанию 10.</string>
+
+    <string name="builtin_shell">Терминал</string>
+    <string name="builtin_shell_desc">Ограничьте время выполнения команды и объём каждого потока вывода.</string>
+    <string name="builtin_shell_timeout">Тайм-аут команды (мс)</string>
+    <string name="builtin_shell_timeout_desc">По умолчанию 60000 мс (60 с).</string>
+    <string name="builtin_shell_output">Лимит вывода на поток (байт)</string>
+    <string name="builtin_shell_output_desc">По умолчанию 64000 байт (~64 КБ); излишек сбрасывается во временный файл.</string>
+</resources>
